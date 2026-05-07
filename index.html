@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Consultorio Médico - Turnos Online</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: Arial, sans-serif; background: #f5f5f5; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  .container { background: white; border-radius: 12px; overflow: hidden; max-width: 560px; width: 90%; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+  .header { background: #2c5f8a; padding: 40px 32px; text-align: center; }
+  .header h1 { color: white; font-size: 26px; font-weight: bold; margin-bottom: 8px; }
+  .header p { color: #b8d4f0; font-size: 14px; }
+  .content { padding: 40px 32px; }
+  .content p { color: #555; font-size: 15px; line-height: 1.7; margin-bottom: 32px; text-align: center; }
+  .buttons { display: flex; flex-direction: column; gap: 16px; }
+  .btn { display: block; text-align: center; padding: 16px 32px; border-radius: 8px; text-decoration: none; font-size: 16px; font-weight: bold; transition: opacity 0.2s; }
+  .btn:hover { opacity: 0.85; }
+  .btn-calendar { background: #f0f7ff; color: #2c5f8a; border: 2px solid #2c5f8a; }
+  .btn-form { background: #2c5f8a; color: white; }
+  .footer { background: #f9f9f9; padding: 20px 32px; border-top: 1px solid #eee; text-align: center; }
+  .footer p { color: #999; font-size: 12px; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>Consultorio Médico</h1>
+    <p>Sistema de turnos online</p>
+  </div>
+  <div class="content">
+    <p>Antes de sacar tu turno, podés verificar la disponibilidad en el calendario. Una vez que encontrés el horario ideal, completá el formulario para reservarlo.</p>
+    <div class="buttons">
+      <a href="https://calendar.google.com/calendar/u/0?cid=ZmFjdW5kb2VzY29iYXJjZWxsb0BnbWFpbC5jb20" target="_blank" class="btn btn-calendar">📅 Ver disponibilidad</a>
+      <a href="https://facuescobar.app.n8n.cloud/form/9340c523-f44f-469a-8354-bdf5e0f1fca2" target="_blank" class="btn btn-form">✅ Sacar turno</a>
+    </div>
+  </div>
+  <div class="footer">
+    <p>Sistema generado automáticamente · Consultorio Médico</p>
+  </div>
+</div>
+</body>
+</html>
